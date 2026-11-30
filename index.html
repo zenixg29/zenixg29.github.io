@@ -869,6 +869,15 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 .g2 .linkbtn{padding:9px 16px;border:1px solid rgba(255,255,255,.16);border-radius:999px;font-weight:600;font-size:.86rem;transition:border-color .2s,background .2s}
 .g2 .linkbtn:hover{border-color:#fb0000;background:rgba(251,0,0,.12)}
 @media (max-width:560px){.g2-bar{flex-direction:column;align-items:flex-start}}
+
+/* Handy-Menü: volle Breite unter der Kopfzeile (Fix 30.11.) */
+@media (max-width: 1000px) {
+  .rgt { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .nav { left: 12px !important; right: 12px !important; top: calc(100% + 6px) !important; pointer-events: auto; max-height: calc(100svh - 110px); overflow-y: auto; }
+  .nav a:not(.btn) { white-space: nowrap; font-size: 1.05rem; }
+  .nav .btn { width: 100%; min-height: 52px; padding: 14px 20px !important; white-space: nowrap; }
+}
+@media (max-width: 700px) { .hero-actions p { max-width: 34ch !important; margin-inline: auto; } }
 </style>
 <script data-goatcounter="https://visibledigital.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
